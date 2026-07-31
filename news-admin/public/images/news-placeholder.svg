@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title description">
+  <title id="title">Ảnh đại diện bài viết</title>
+  <desc id="description">Nền trừu tượng dành cho bài viết chưa có ảnh</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14213d"/>
+      <stop offset="0.55" stop-color="#284b63"/>
+      <stop offset="1" stop-color="#3c6e71"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="15%" r="70%">
+      <stop offset="0" stop-color="#f4d35e" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#f4d35e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#background)"/>
+  <rect width="1200" height="720" fill="url(#glow)"/>
+  <circle cx="160" cy="650" r="270" fill="#fff" opacity=".05"/>
+  <circle cx="1090" cy="60" r="190" fill="#fff" opacity=".06"/>
+  <g transform="translate(465 220)" fill="none" stroke="#fff" stroke-width="18" opacity=".9">
+    <rect x="0" y="0" width="270" height="260" rx="24"/>
+    <path d="M42 62h186M42 112h120M42 168h85M150 168h78M42 216h186"/>
+  </g>
+  <text x="600" y="555" fill="#fff" font-family="Arial, sans-serif" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="8">LAB 11 NEWS</text>
+</svg>
